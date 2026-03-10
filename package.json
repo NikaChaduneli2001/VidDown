@@ -12,7 +12,7 @@
   "description": "",
   "dependencies": {
     "child_process": "^1.0.2",
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "nodemon": "^3.1.9",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1"
